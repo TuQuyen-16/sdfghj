@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "title": "Lịch trình 1 ngày khám phá Pleiku",
+    "slug": "lich-trinh-1-ngay-pleiku",
+    "duration_label": "1 ngày",
+    "summary": "Hành trình ngắn gọn cho người đi lần đầu, tập trung các điểm biểu tượng của thành phố cao nguyên.",
+    "content": [
+      "Buổi sáng: Tham quan Biển Hồ T'Nưng, chụp ảnh tại hàng thông và thưởng thức cà phê sáng bên hồ.",
+      "Buổi trưa: Ăn phở khô hai tô - đặc sản nổi tiếng nhất của Pleiku - tại trung tâm thành phố, nghỉ ngơi ngắn.",
+      "Buổi chiều: Ghé Chùa Minh Thành ngắm kiến trúc Á Đông, sau đó dạo Quảng trường Đại Đoàn Kết và ăn tối tại khu trung tâm."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lịch trình 2 ngày 1 đêm cao nguyên Gia Lai",
+    "slug": "lich-trinh-2-ngay-1-dem-gia-lai",
+    "duration_label": "2 ngày 1 đêm",
+    "summary": "Kết hợp thiên nhiên, văn hóa và ẩm thực cao nguyên cho chuyến đi cuối tuần.",
+    "content": [
+      "Ngày 1: Đến Pleiku, tham quan Biển Hồ T'Nưng, ăn trưa đặc sản phở khô, chiều ghé Chùa Minh Thành, tối dạo phố và cà phê sân vườn.",
+      "Ngày 2: Di chuyển sớm đến Chư Đăng Ya (đẹp nhất vào mùa dã quỳ tháng 11-12), ghé các điểm check-in lân cận. Ăn trưa rồi quay về trung tâm mua cà phê và mật ong rừng làm quà."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Lịch trình thiên nhiên và ảnh đẹp Pleiku",
+    "slug": "lich-trinh-thien-nhien-va-anh-dep",
+    "duration_label": "1.5 ngày",
+    "summary": "Dành cho người thích cảnh quan cao nguyên và chụp ảnh phong cảnh.",
+    "content": [
+      "Sáng sớm ngày đầu: Ra Biển Hồ T'Nưng khi mặt trời mọc để chụp ảnh sương sớm; đi dọc cung đường thông ven hồ. Buổi chiều: Chư Đăng Ya hoặc điểm ngắm hoàng hôn vùng ven Pleiku.",
+      "Sáng hôm sau: Đi chậm tại các quán cà phê sân vườn, tổng hợp ảnh và kết thúc chuyến đi."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Lịch trình 3 ngày 2 đêm Pleiku - Quy Nhơn",
+    "slug": "lich-trinh-3-ngay-pleiku-quy-nhon",
+    "duration_label": "3 ngày 2 đêm",
+    "summary": "Hành trình liên tỉnh đặc biệt: xuất phát từ cao nguyên Pleiku, băng qua đèo An Khê để về biển Quy Nhơn.",
+    "content": [
+      "Ngày 1 (Pleiku): Khám phá Biển Hồ T'Nưng, Chùa Minh Thành và thưởng thức phở khô buổi tối. Nghỉ đêm tại Pleiku.",
+      "Ngày 2 (Di chuyển + Quy Nhơn): Sáng: Chư Đăng Ya trước khi lên đường. Di chuyển theo Quốc lộ 19 qua An Khê - Bình Khê xuống Quy Nhơn (khoảng 4 tiếng). Chiều: Tắm biển Quy Nhơn, ăn tối bún chả cá đặc sản.",
+      "Ngày 3 (Quy Nhơn): Sáng sớm đi Kỳ Co hoặc Eo Gió. Chiều: Ghé Ghềnh Ráng - Mộ Hàn Mặc Tử và Tháp Đôi. Mua bánh ít lá gai về làm quà trước khi về."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Lịch trình 2 ngày 1 đêm biển Quy Nhơn",
+    "slug": "lich-trinh-2-ngay-bien-quy-nhon",
+    "duration_label": "2 ngày 1 đêm",
+    "summary": "Hành trình tập trung khám phá vùng biển đảo nổi tiếng phía Bình Định của tỉnh Gia Lai - Bình Định.",
+    "content": [
+      "Ngày 1: Đến Quy Nhơn, nhận phòng, ra bãi biển trung tâm buổi chiều. Ăn tối bún chả cá, dạo phố biển ban đêm.",
+      "Ngày 2: Sáng sớm đi thuyền ra Kỳ Co (đặt vé trước, xuất phát từ bến Nhơn Lý). Tắm biển, lặn biển ở Hòn Khô. Buổi chiều: Eo Gió để ngắm hoàng hôn và chụp ảnh. Ghé Ghềnh Ráng trước khi kết thúc chuyến đi."
+    ]
+  }
+]
